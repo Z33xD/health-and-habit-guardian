@@ -64,7 +64,7 @@ DynamoDB is intended to be used as the agent's memory and logging layer. They ar
 | Attribute | Purpose |
 | --------- | ------- |
 | `run_id` (partition key) | Unique n8n execution |
-| `started_at`, `ended_at | Execution timing |
+| `started_at`, `ended_at` | Execution timing |
 | `status` | RUNNING, SUCCESS, PARTIAL, FAILED |
 | `users_evaluated` | Number evaluated |
 | `signals_found` | Number of actionable signals |
