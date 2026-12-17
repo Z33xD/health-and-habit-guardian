@@ -468,7 +468,9 @@ def generate_data(
     sleep_rows = []
     heart_rate_rows = []
 
-    start_date = date(2026, 8, 1)
+    # Generate data ending today, going back num_days - 1 days.
+    end_date = date.today()
+    start_date = end_date - timedelta(days=num_days - 1)
 
     for user in users:
         for day_index in range(num_days):
